@@ -26,7 +26,7 @@ I am a Professor in the [Department of Physics & Astronomy](https://physics.rice
 - Muon-Ion Collider concept
 
 ## Recent publications
-1. D. Acosta et al., "Near-Beam Muon Detectors for an LHµC Experiment", Ultra-cold muons for the LHC (2026)
+1. D. Acosta et al., "Near-Beam Muon Detectors for an LHµC Experiment", Ultra-cold muons for the LHC (2026), [proceedings](https://github.com/acostad/acostad.github.io/blob/main/muondetectors.pdf)
 2. D. Acosta et al., "Luminosity Measurements and a Forward Muon Spectrometer for Muon Collider and Muon-Hadron Collider Experiments at the TeV Scale", [DPF2026](https://indico.fnal.gov/event/72820/contributions/342364/attachments/199965/278751/FwdMuonAndLumi-Acosta.pdf) (2026)
 3. M. Abbott et al., "High Multiplicity Trigger for long-lived particles in CMS detector", [Journal of Instrumentation, 21, P07040 (2026)](https://iopscience.iop.org/article/10.1088/1748-0221/21/07/P07040)
 4. E. Yigitbasi (CMS Collaboration), "Design and deployment of a fast neural network for measuring the properties of muons originating from displaced vertices in the CMS Endcap Muon Track Finder", [arXiv:2509.21062](https://arxiv.org/abs/2509.21062) (2025)
